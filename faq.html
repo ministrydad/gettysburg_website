@@ -146,7 +146,43 @@
   <!-- FAQ Section -->
   <main class="px-6 py-16">
     <div class="max-w-3xl mx-auto space-y-4">
-      
+
+      <!-- FAQ Item: Hours -->
+      <div class="faq-item rounded-2xl overflow-hidden">
+        <div class="faq-question p-6 flex items-center justify-between" onclick="toggleFAQ(this)">
+          <h3 class="font-display text-xl md:text-2xl tracking-wide text-white pr-4">
+            <i class="fas fa-clock text-brand-blue mr-3"></i>WHEN ARE YOU OPEN?
+          </h3>
+          <div class="faq-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
+               style="background: rgba(0,160,226,0.2);">
+            <i class="fas fa-plus text-brand-blue"></i>
+          </div>
+        </div>
+        <div class="faq-answer px-6">
+          <div class="pb-6 pt-2 border-t border-white/10">
+            <p class="font-body text-slate-300 leading-relaxed mb-4">
+              <span class="text-white font-semibold">Online booking is available any time, any day</span>, from <span class="text-white font-semibold">10:45am to 10pm</span>. Pick your room, pick your time, and we'll be there to run it.
+            </p>
+            <p class="font-body text-slate-300 leading-relaxed mb-4">
+              If you'd rather walk in or just drop by, that's where the day of the week matters:
+            </p>
+            <ul class="font-body text-slate-300 space-y-2 mb-4">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-brand-blue text-sm mt-1"></i>
+                <span><span class="text-white font-semibold">Monday through Thursday:</span> we run on-call during these quieter days, so there may not be anyone in the building without a booking on the schedule.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-brand-blue text-sm mt-1"></i>
+                <span><span class="text-white font-semibold">Friday through Sunday:</span> staff is in-house during hours. Weekends are the best time to swing by if you're hoping to walk in.</span>
+              </li>
+            </ul>
+            <p class="font-body text-slate-300 leading-relaxed">
+              Planning to stop in without a reservation? Give us a quick call at <a href="tel:7177695397" class="text-brand-blue hover:text-white transition-colors">(717) 769-5397</a> first to make sure we're there.
+            </p>
+          </div>
+        </div>
+      </div>
+
       <!-- FAQ Item 1 -->
       <div class="faq-item rounded-2xl overflow-hidden">
         <div class="faq-question p-6 flex items-center justify-between" onclick="toggleFAQ(this)">
@@ -201,22 +237,25 @@
         <div class="faq-answer px-6">
           <div class="pb-6 pt-2 border-t border-white/10">
             <p class="font-body text-slate-300 leading-relaxed mb-4">
-              Absolutely they are! The only thing we want to share with you is the following:
+              Absolutely they are! A few things to keep in mind:
             </p>
-            <ul class="font-body text-slate-300 space-y-2">
+            <ul class="font-body text-slate-300 space-y-2 mb-4">
               <li class="flex items-start gap-3">
                 <i class="fas fa-chevron-right text-brand-blue text-sm mt-1"></i>
-                <span>If all the rooms are booked up, you may have to wait.</span>
+                <span><span class="text-white font-semibold">Weekends (Fri through Sun)</span> are the best time to walk in. Staff is in-house during hours, so your odds of getting right into a room are much higher.</span>
               </li>
               <li class="flex items-start gap-3">
                 <i class="fas fa-chevron-right text-brand-blue text-sm mt-1"></i>
-                <span>Reservations do take priority over walk-ins.</span>
+                <span><span class="text-white font-semibold">Weekdays (Mon through Thu)</span> run mostly on-call. Walk-ins may not work during quieter times, so a quick call ahead is the safest bet.</span>
               </li>
               <li class="flex items-start gap-3">
                 <i class="fas fa-chevron-right text-brand-blue text-sm mt-1"></i>
-                <span>Staff limitations may prevent us from taking walk-ins.</span>
+                <span>If all the rooms are already booked, you may have to wait. Reservations take priority over walk-ins.</span>
               </li>
             </ul>
+            <p class="font-body text-slate-300 leading-relaxed">
+              When in doubt, give us a ring at <a href="tel:7177695397" class="text-brand-blue hover:text-white transition-colors">(717) 769-5397</a> before you head over.
+            </p>
           </div>
         </div>
       </div>
