@@ -23,7 +23,7 @@ const rooms = [
     difficulty: 5,
     escapeRate: 70,
     duration: 60,
-    players: '2-8',
+    players: '2-10',
     image: IMAGES.heist,
     icon: 'fa-scroll',
     color: '#F59E0B'
@@ -36,7 +36,7 @@ const rooms = [
     difficulty: 6,
     escapeRate: 50,
     duration: 60,
-    players: '2-8',
+    players: '2-10',
     image: IMAGES.madhatter,
     icon: 'fa-hat-wizard',
     color: '#EC4899'
@@ -382,7 +382,7 @@ function RoomCarousel() {
 function HowItWorks() {
   const steps = [
     { icon: 'fa-calendar-check', title: 'BOOK ONLINE', description: 'Pick your room, choose your time, and reserve your adventure in seconds.' },
-    { icon: 'fa-users', title: 'GATHER YOUR CREW', description: 'Bring 2-8 of your sharpest friends, family, or coworkers.' },
+    { icon: 'fa-users', title: 'GATHER YOUR CREW', description: 'Bring 2-10 of your sharpest friends, family, or coworkers.' },
     { icon: 'fa-door-open', title: 'GET BRIEFED', description: 'Your game master sets the scene and explains the rules.' },
     { icon: 'fa-clock', title: 'BEAT THE CLOCK', description: '60 minutes to solve puzzles, crack codes, and escape!' },
   ];
